@@ -1,0 +1,8 @@
+{
+  "appId": "com.mergifystudios.pitchcounter",
+  "appName": "Pitch Counter",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
